@@ -1,2 +1,2 @@
-# radar-senado_mg
+# radar_senado_private
 
